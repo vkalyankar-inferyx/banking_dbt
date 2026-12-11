@@ -6,9 +6,9 @@ banking_dbt:
   outputs:
     dev:
       type: postgres
-      host: localhost
-      user: datahub_user
-      pass: "DataHub@123"
+      host: 10.120.16.113
+      user: inferyx
+      pass: "inferyx"
       port: 5432
       dbname: banking_db
       schema: dbt_poc
